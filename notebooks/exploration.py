@@ -51,8 +51,3 @@ print("\n" + "=" * 50)
 print("Exploration terminee !")
 print("Prochain lab : entrainer un modele ML")
 print("=" * 50)
-
-# ===== EXERCICE 1 : par sexe et diagnostic =====
-print("\n--- Repartition par sexe et diagnostic ---")
-sexe_diag = df.groupby(["sexe", "diagnostic"]).size()
-print(sexe_diag.to_string())

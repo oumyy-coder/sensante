@@ -12,12 +12,14 @@ Assistant de pre - diagnostic medical pour le Senegal .
 SenSante utilise le Machine Learning pour aider au
 pre - diagnostic des maladies courantes ( paludisme ,
 grippe , typhoide ) a partir des symptomes du patient .
-## Structure du projet
-- ` data / ` : Donnees patients ( CSV )
-- ` models / ` : Modele ML serialise
-- ` api / ` : API FastAPI
-- ` frontend / ` : Interface web
-- ` notebooks / ` : Scripts d'exploration
+## Demo en ligne
+https://oumy56-sensante.hf.space
+## Stack
+- scikit - learn ( modele ML )
+- FastAPI ( API REST )
+- Tailwind CSS ( frontend responsive )
+- Groq / Llama 3 ( explication LLM )
+- Docker ( conteneurisation )
 ## Auteur
 Oumy Niang - Dut2 info - ESP/ UCAD
 ## Cours
